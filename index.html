@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TryOn IQ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME SCREEN -->
+    <section id="home" class="screen active">
+
+        <div class="hero">
+            <p class="brand">AURA PRESENTS</p>
+
+            <h1>TryOn IQ</h1>
+
+            <h2>Your Smart Trial Room</h2>
+
+            <p class="tagline">
+                Find your style. Try it. Love it.
+            </p>
+
+            <button id="startButton" class="primary-btn">
+                START TRY-ON
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- UPLOAD SCREEN -->
+    <section id="uploadScreen" class="screen">
+
+        <div class="container">
+
+            <h2>Upload Your Photo</h2>
+
+            <p>
+                Upload a clear photo to get personalized outfit suggestions.
+            </p>
+
+            <input
+                type="file"
+                id="photoInput"
+                accept="image/*"
+            >
+
+            <div id="previewContainer">
+                <img id="photoPreview" alt="Your uploaded photo">
+            </div>
+
+            <button id="continueButton" class="primary-btn">
+                CONTINUE
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ANALYSIS SCREEN -->
+    <section id="analysisScreen" class="screen">
+
+        <div class="container">
+
+            <h2>Analyzing Your Style...</h2>
+
+            <div class="loader"></div>
+
+            <p id="analysisText">
+                Please wait while TryOn IQ analyzes your preferences.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECOMMENDATION SCREEN -->
+    <section id="recommendationScreen" class="screen">
+
+        <div class="container">
+
+            <h2>✨ Recommended For You</h2>
+
+            <p>Here are some looks selected for you.</p>
+
+            <div class="outfit-grid">
+
+                <div class="outfit-card">
+
+                    <div class="outfit-image">
+                        👕
+                    </div>
+
+                    <h3>Smart Casual</h3>
+
+                    <p>Blue Shirt + Black Trousers</p>
+
+                    <button class="try-btn" data-outfit="Smart Casual">
+                        TRY THIS LOOK
+                    </button>
+
+                </div>
+
+
+                <div class="outfit-card">
+
+                    <div class="outfit-image">
+                        👗
+                    </div>
+
+                    <h3>Elegant Look</h3>
+
+                    <p>Classic Outfit + Accessories</p>
+
+                    <button class="try-btn" data-outfit="Elegant Look">
+                        TRY THIS LOOK
+                    </button>
+
+                </div>
+
+
+                <div class="outfit-card">
+
+                    <div class="outfit-image">
+                        👚
+                    </div>
+
+                    <h3>Casual Look</h3>
+
+                    <p>Comfortable Everyday Style</p>
+
+                    <button class="try-btn" data-outfit="Casual Look">
+                        TRY THIS LOOK
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRY-ON SCREEN -->
+    <section id="tryonScreen" class="screen">
+
+        <div class="container">
+
+            <h2>🪞 Your Try-On Look</h2>
+
+            <p id="selectedOutfit">
+                Selected outfit will appear here.
+            </p>
+
+            <div class="tryon-preview">
+
+                <div>
+                    <h3>Your Photo</h3>
+                    <img id="tryonPhoto" alt="Your photo">
+                </div>
+
+                <div class="result-box">
+                    <h3>Try-On Preview</h3>
+                    <div class="preview-placeholder">
+                        👗
+                        <p>Try-On Result</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button id="accessoryButton" class="primary-btn">
+                ADD ACCESSORIES
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACCESSORIES SCREEN -->
+    <section id="accessoryScreen" class="screen">
+
+        <div class="container">
+
+            <h2>✨ Complete Your Look</h2>
+
+            <p>Choose an accessory.</p>
+
+            <div class="accessory-grid">
+
+                <button class="accessory-btn" data-accessory="Watch">
+                    ⌚ Watch
+                </button>
+
+                <button class="accessory-btn" data-accessory="Bag">
+                    👜 Bag
+                </button>
+
+                <button class="accessory-btn" data-accessory="Sneakers">
+                    👟 Sneakers
+                </button>
+
+            </div>
+
+            <p id="selectedAccessory">
+                No accessory selected.
+            </p>
+
+            <button id="finalLookButton" class="primary-btn">
+                VIEW COMPLETE LOOK
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL LOOK SCREEN -->
+    <section id="finalScreen" class="screen">
+
+        <div class="container">
+
+            <h2>✨ Your Complete Look</h2>
+
+            <div class="final-result">
+
+                <img id="finalPhoto" alt="Your final look">
+
+                <div>
+                    <h3 id="finalOutfit">
+                        Outfit
+                    </h3>
+
+                    <p id="finalAccessory">
+                        Accessory
+                    </p>
+                </div>
+
+            </div>
+
+            <button id="deleteButton" class="danger-btn">
+                DELETE PHOTO
+            </button>
+
+            <button id="restartButton" class="secondary-btn">
+                TRY ANOTHER LOOK
+            </button>
+
+        </div>
+
+    </section>
+<div id="recommendations">
+    <h2>Recommended For You</h2>
+    <div id="recommendation-list"></div>
+</div>
+     <script src="ai-analysis.js"></script> 
+     <script src="recommendation.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html> 
